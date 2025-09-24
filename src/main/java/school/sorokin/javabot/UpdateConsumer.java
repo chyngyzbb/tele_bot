@@ -119,7 +119,9 @@ public class UpdateConsumer implements LongPollingSingleThreadUpdateConsumer {
                 SendPhoto sendPhoto = SendPhoto.builder()
                         .chatId(chatId)
                         .photo(new InputFile(inputStream, "random.jpg"))
-                        .caption("Ваша случайная картинка")
+                        .caption("Ваша случайная картинка !!!")
+
+
                         .build();
 
                 telegramClient.execute(sendPhoto);
